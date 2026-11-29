@@ -18,13 +18,13 @@ A responsive coaching institute website built using HTML, CSS and JavaScript.
 ## Website Screenshots
 
 ### Homepage
-![Apex Academy Homepage](coaching-institute-website/Screenshots/Homepage.jpg)
+![Apex Academy Homepage](https://raw.githubusercontent.com/bishnoi29hardik/apex-academy-website/main/coaching-institute-website/Screenshots/Homepage.jpg)
 
 ### Courses Section
-![Apex Academy Courses](coaching-institute-website/Screenshots/Courses.jpg)
+![Apex Academy Courses](https://raw.githubusercontent.com/bishnoi29hardik/apex-academy-website/main/coaching-institute-website/Screenshots/Courses.jpg)
 
 ### Enquiry Section
-![Apex Academy Enquiry](coaching-institute-website/Screenshots/Enquiry.jpg)
+![Apex Academy Enquiry](https://raw.githubusercontent.com/bishnoi29hardik/apex-academy-website/main/coaching-institute-website/Screenshots/Enquiry.jpg)
 
 ## Live Demo
 https://apex-academy-example.netlify.app
